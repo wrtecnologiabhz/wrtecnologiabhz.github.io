@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Essencial -->
+  <title>WR Soluções em Tecnologia da Informação e Segurança Eletrônica | BH</title>
+  <meta name="description" content="WR Soluções em Tecnologia da Informação e Segurança Eletrônica em Belo Horizonte. CFTV, alarmes, controle de acesso, assistência técnica, computadores sob medida, redes e suporte.">
+  <meta name="keywords" content="WR Soluções em Tecnologia da Informação e Segurança Eletrônica, WR Tecnologia, Belo Horizonte, assistência técnica, computadores sob medida, CFTV, câmeras de segurança, alarme, controle de acesso, redes corporativas">
+  <meta name="author" content="WR Soluções em Tecnologia da Informação e Segurança Eletrônica">
+  <meta name="theme-color" content="#0B1120">
+
+  <!-- Open Graph (Compartilhamento em Redes Sociais e WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="WR Soluções em Tecnologia da Informação e Segurança Eletrônica | BH">
+  <meta property="og:description" content="Tecnologia da informação e segurança eletrônica em Belo Horizonte: CFTV, alarmes, controle de acesso, assistência e redes.">
+  <meta property="og:image" content="logo.jpg">
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+  <!-- Google Fonts: Plus Jakarta Sans (Títulos) & Inter (Textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Folha de Estilos Principal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Link de Acessibilidade para Navegação por Teclado -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- =========================================================================
+       1. HEADER / NAVEGAÇÃO FIXA (GLASSMORPHISM)
+       ========================================================================= -->
+  <header class="site-header" id="topo">
+    <div class="header-progress" id="header-progress" aria-hidden="true"></div>
+    <div class="container header-container">
+      <!-- Logo Textual Estilizada -->
+      <a href="#inicio" class="brand-logo" aria-label="WR Soluções em Tecnologia da Informação e Segurança Eletrônica - Ir para o início">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="logo.jpg" alt="" width="1100" height="733">
+        </span>
+      </a>
+
+      <!-- Navegação Principal (Desktop) -->
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active">Início</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li><a href="https://hesk.tail366003.ts.net/" class="nav-link" target="_blank" rel="noopener noreferrer">Suporte</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão Hambúrguer Mobile -->
+      <div class="header-actions">
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile (Drawer Deslizante) -->
+    <div class="mobile-overlay" id="mobile-overlay" hidden></div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile" aria-hidden="true">
+      <div class="mobile-drawer-header">
+        <img class="mobile-brand-logo" src="logo.jpg" alt="WR Soluções em Tecnologia da Informação e Segurança Eletrônica" width="1100" height="733">
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu de navegação">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+        <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+        <li><a href="#diferenciais" class="mobile-nav-link">Diferenciais</a></li>
+        <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+        <li><a href="#depoimentos" class="mobile-nav-link">Depoimentos</a></li>
+        <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+        <li><a href="https://hesk.tail366003.ts.net/" class="mobile-nav-link" target="_blank" rel="noopener noreferrer">Suporte</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="#contato" class="btn btn-primary btn-full mobile-nav-link">
+          Solicitar Orçamento
+        </a>
+        <a
+          href="https://wa.me/5531985114250?text=Em%20que%20posso%20ajudar"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-light btn-full"
+        >
+          Falar no WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- =========================================================================
+         2. HERO SECTION
+         ========================================================================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-spotlight" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-3" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Coluna Principal de Texto -->
+        <div class="hero-content">
+          <div class="hero-badge hero-animate" style="--hero-delay: 60ms;">
+            <span class="status-dot" aria-hidden="true"></span>
+            WR Soluções em Tecnologia da Informação e Segurança Eletrônica • Belo Horizonte
+          </div>
+
+          <h1 class="hero-title hero-animate" style="--hero-delay: 150ms;">
+            Proteção inteligente e <span class="text-gradient">tecnologia</span> para sua empresa ou residência.
+          </h1>
+
+          <p class="hero-subtitle hero-animate" style="--hero-delay: 240ms;">
+            Fornecedor de sistemas de segurança eletrônica e especialista em tecnologia da informação em <strong>Belo Horizonte</strong>. Da instalação de CFTV e controle de acesso à assistência para aparelhos de todas as marcas e modelos e à implantação de redes corporativas — a <strong>WR Soluções em Tecnologia da Informação e Segurança Eletrônica</strong> entrega engenharia técnica e suporte ágil.
+          </p>
+
+          <!-- Botões de Ação -->
+          <div class="hero-actions hero-animate" style="--hero-delay: 330ms;">
+            <a
+              href="https://wa.me/5531985114250?text=Em%20que%20posso%20ajudar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Orçamento via WhatsApp
+            </a>
+            <a href="#servicos" class="btn btn-outline-light btn-lg">
+              Explorar Serviços
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Selos de Confiança -->
+          <ul class="trust-badges" aria-label="Diferenciais imediatos">
+            <li class="trust-item hero-animate" style="--hero-delay: 430ms;">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                </svg>
+              </span>
+              <span>Atendimento Ágil</span>
+            </li>
+            <li class="trust-item hero-animate" style="--hero-delay: 510ms;">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="16" height="16" x="4" y="4" rx="2"/>
+                  <rect width="6" height="6" x="9" y="9" rx="1"/>
+                  <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+                </svg>
+              </span>
+              <span>Equipamentos de Ponta</span>
+            </li>
+            <li class="trust-item hero-animate" style="--hero-delay: 590ms;">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <span>Garantia nos Serviços</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Painel Visual Tecnológico (Destaque Corporativo) -->
+        <div class="hero-visual hero-animate hero-animate-panel" style="--hero-delay: 220ms;" aria-hidden="true">
+          <div class="tech-panel">
+            <div class="tech-panel-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="panel-label">WR • Ecossistema Integrado</span>
+              <span class="panel-live">
+                <span class="live-dot"></span> Online
+              </span>
+            </div>
+
+            <div class="tech-panel-body">
+              <!-- Card 1: CFTV -->
+              <div class="status-card hero-animate" style="--hero-delay: 380ms;">
+                <div class="status-card-icon icon-cyan">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/>
+                    <path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/>
+                    <path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15"/>
+                    <path d="M2 21v-4"/>
+                    <path d="M7 9h.01"/>
+                  </svg>
+                </div>
+                <div class="status-card-info">
+                  <span class="status-card-title">Monitoramento CFTV IP</span>
+                  <span class="status-card-meta">Acesso em tempo real via celular</span>
+                </div>
+                <span class="status-pill status-ok">Ativo</span>
+              </div>
+
+              <!-- Card 2: Redes -->
+              <div class="status-card hero-animate" style="--hero-delay: 480ms;">
+                <div class="status-card-icon icon-blue">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="8" x="2" y="2" rx="2" ry="2"/>
+                    <rect width="20" height="8" x="2" y="14" rx="2" ry="2"/>
+                    <line x1="6" x2="6.01" y1="6" y2="6"/>
+                    <line x1="6" x2="6.01" y1="18" y2="18"/>
+                  </svg>
+                </div>
+                <div class="status-card-info">
+                  <span class="status-card-title">Infraestrutura &amp; Redes</span>
+                  <span class="status-card-meta">Cabeamento estruturado e Wi-Fi Pro</span>
+                </div>
+                <span class="status-pill status-ok">1 Gbps</span>
+              </div>
+
+              <!-- Card 3: Acesso -->
+              <div class="status-card hero-animate" style="--hero-delay: 580ms;">
+                <div class="status-card-icon icon-indigo">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                  </svg>
+                </div>
+                <div class="status-card-info">
+                  <span class="status-card-title">Alarme &amp; Controle de Acesso</span>
+                  <span class="status-card-meta">Biometria, fechaduras e sensores</span>
+                </div>
+                <span class="status-pill status-ok">Protegido</span>
+              </div>
+
+              <!-- Barra de Desempenho Inferior -->
+              <div class="panel-metrics hero-animate" style="--hero-delay: 680ms;">
+                <div class="mini-metric">
+                  <span class="mini-metric-value">24/7</span>
+                  <span class="mini-metric-label">Monitoramento Móvel</span>
+                </div>
+                <div class="mini-metric-divider"></div>
+                <div class="mini-metric">
+                  <span class="mini-metric-value">100%</span>
+                  <span class="mini-metric-label">Instalação Padronizada</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. SERVIÇOS (INFORMÁTICA & SEGURANÇA ELETRÔNICA COM ABAS INTERATIVAS)
+         ========================================================================= -->
+    <section class="section section-light" id="servicos">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow">Nossas Especialidades</span>
+          <h2 class="section-title">Soluções completas em dois pilares essenciais</h2>
+          <p class="section-subtitle">
+            Projetamos, instalamos e mantemos sistemas de <strong>Informática</strong> e <strong>Segurança Eletrônica</strong> sob medida para residências, comércios e empresas.
+          </p>
+        </div>
+
+        <div class="solutions-showcase reveal">
+          <div class="solutions-showcase-header">
+            <span class="solutions-showcase-eyebrow">Proteção e tecnologia</span>
+            <h3>Mais proteção para sua empresa</h3>
+          </div>
+          <div class="solutions-highlight-grid">
+            <article class="solution-highlight-card">
+              <span class="solution-highlight-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M12 8v4"/>
+                  <path d="M12 16h.01"/>
+                </svg>
+              </span>
+              <h4>Firewall de Borda L7</h4>
+              <p>Proteção de rede com filtragem de conteúdo, controle de tráfego e prevenção contra ameaças avançadas.</p>
+            </article>
+            <article class="solution-highlight-card">
+              <span class="solution-highlight-icon solution-highlight-icon-green" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3 14 5.2l3-.2.5 2.8 2.5 1.7-1.2 2.7 1.2 2.7-2.5 1.7-.5 2.8-3-.2L12 21l-2-2.2-3 .2-.5-2.8L4 14.5l1.2-2.7L4 9.1l2.5-1.7L7 4.6l3 .2L12 3z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <h4>Antivírus Corporativo</h4>
+              <p>Proteção contra malware e ransomware com gerenciamento centralizado dos dispositivos da empresa.</p>
+            </article>
+            <article class="solution-highlight-card">
+              <span class="solution-highlight-icon solution-highlight-icon-blue" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="13" rx="2"/>
+                  <path d="M2 21h20"/>
+                  <path d="m8 21 1-4"/>
+                  <path d="m16 21-1-4"/>
+                </svg>
+              </span>
+              <h4>Manutenção em Informática</h4>
+              <p>Suporte preventivo e corretivo para computadores, servidores e infraestrutura tecnológica.</p>
+            </article>
+            <article class="solution-highlight-card">
+              <span class="solution-highlight-icon solution-highlight-icon-purple" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="10" width="18" height="11" rx="2"/>
+                  <path d="M7 10V7a5 5 0 0 1 10 0v3"/>
+                  <circle cx="12" cy="15" r="1"/>
+                </svg>
+              </span>
+              <h4>Segurança Eletrônica</h4>
+              <p>CFTV, alarmes e monitoramento para reduzir riscos e reforçar a proteção do seu patrimônio.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="technology-gallery reveal" aria-labelledby="technology-gallery-title">
+          <div class="technology-gallery-header">
+            <span class="section-eyebrow">Infraestrutura e equipamentos</span>
+            <h3 id="technology-gallery-title">Tecnologia para cada necessidade</h3>
+          </div>
+          <div class="technology-gallery-grid">
+            <article class="technology-card">
+              <img src="assets/notebook.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Notebooks</h4>
+              <p>Manutenção, suporte e upgrades para o seu dia a dia.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/desktop.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Desktops</h4>
+              <p>Computadores sob medida, configurados para o que você precisa.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/servers.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Servidores</h4>
+              <p>Infraestrutura estável para dados, sistemas e redes.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/firewall.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Firewall</h4>
+              <p>Mais controle e proteção para a rede da sua empresa.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="technology-gallery security-gallery reveal" aria-labelledby="security-gallery-title">
+          <div class="technology-gallery-header">
+            <span class="section-eyebrow">Segurança eletrônica</span>
+            <h3 id="security-gallery-title">Proteção inteligente para seu espaço</h3>
+          </div>
+          <div class="technology-gallery-grid security-gallery-grid">
+            <article class="technology-card">
+              <img src="assets/cctv-camera.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Câmeras CFTV analógicas e IP</h4>
+              <p>Sistemas convencionais com DVR ou IP com NVR, com opções Intelbras e Hikvision.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/alarm-system.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Alarmes inteligentes</h4>
+              <p>Sistemas de alarme Intelbras e JFL para proteção residencial e empresarial.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/tag-access.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Acesso por tag</h4>
+              <p>Controle de abertura de portas com leitor e credenciais por aproximação.</p>
+            </article>
+            <article class="technology-card">
+              <img src="assets/gate-access.svg" alt="" width="480" height="300" loading="lazy">
+              <h4>Acionamento do portão por tag e celular</h4>
+              <p>Use a tag no videoporteiro ou acione o portão pelo celular, inclusive por comando de voz, sem controle remoto, em sistemas compatíveis.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Abas Interativas para Filtragem -->
+        <div class="service-tabs reveal" role="tablist" aria-label="Filtrar categoria de serviços">
+          <button
+            type="button"
+            class="tab-btn is-active"
+            role="tab"
+            id="tab-todos"
+            aria-selected="true"
+            aria-controls="panel-servicos"
+            data-filter="all"
+          >
+            Todos os Serviços
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-seguranca"
+            aria-selected="false"
+            aria-controls="panel-seguranca"
+            data-filter="seguranca"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            Segurança Eletrônica
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-informatica"
+            aria-selected="false"
+            aria-controls="panel-informatica"
+            data-filter="informatica"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="14" x="2" y="3" rx="2"/>
+              <line x1="8" x2="16" y1="21" y2="21"/>
+              <line x1="12" x2="12" y1="17" y2="21"/>
+            </svg>
+            Informática
+          </button>
+        </div>
+
+        <div id="panel-servicos" class="services-wrapper">
+          <!-- BLOCO 1: SEGURANÇA ELETRÔNICA -->
+          <div class="service-pillar" id="panel-seguranca" data-category="seguranca">
+            <div class="pillar-header reveal">
+              <div class="pillar-title-group">
+                <span class="pillar-badge">Pilar 01</span>
+                <h3 class="pillar-title">Segurança Eletrônica</h3>
+              </div>
+              <p class="pillar-desc">Proteção patrimonial inteligente com visualização remota.</p>
+            </div>
+
+            <div class="services-grid" data-stagger="80">
+              <!-- Card S1 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Câmeras CFTV (HD e IP)</h3>
+                <p class="service-card-text">
+                  Instalação de câmeras de alta definição com visão noturna colorida, gravação contínua e acompanhamento ao vivo diretamente pelo celular.
+                </p>
+                <a href="#contato" class="service-link" data-service="Câmeras CFTV (HD e IP)">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card S2 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/>
+                    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Centrais de Alarme</h3>
+                <p class="service-card-text">
+                  Sistemas de alarme inteligentes com sensores de movimento internos/externos, sirene e alertas instantâneos via aplicativo no smartphone.
+                </p>
+                <a href="#contato" class="service-link" data-service="Centrais de Alarme">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card S3 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12C2 6.5 6.5 2 12 2a10 10 0 0 1 8 4"/>
+                    <path d="M5 19.5C5.5 18 6 15 6 12c0-.7.12-1.37.34-2"/>
+                    <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/>
+                    <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/>
+                    <path d="M8.65 22c.21-.66.45-1.32.57-2"/>
+                    <path d="M14 13.12c0 2.38 0 6.38-1 8.88"/>
+                    <path d="M2 16h.01"/>
+                    <path d="M21.8 16c.2-2 .131-5.354 0-6"/>
+                    <path d="M9 6.8a6 6 0 0 1 9 5.2c0 .47 0 1.17-.02 2"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Controle de Acesso</h3>
+                <p class="service-card-text">
+                  Gestão segura de entradas para empresas e condomínios com reconhecimento facial, biometria, cartões RFID e histórico detalhado de acessos.
+                </p>
+                <a href="#contato" class="service-link" data-service="Controle de Acesso">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card S4 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    <circle cx="12" cy="16" r="1"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Fechaduras Digitais</h3>
+                <p class="service-card-text">
+                  Praticidade e segurança sem chaves. Instalação profissional de fechaduras eletrônicas com senha, biometria e abertura remota para portas de madeira ou vidro.
+                </p>
+                <a href="#contato" class="service-link" data-service="Fechaduras Digitais">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card S5 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Interfonia e Videoporteiro</h3>
+                <p class="service-card-text">
+                  Identifique visitantes com áudio e vídeo nítidos antes de abrir o portão, com opções integradas ao smartphone para atender de onde estiver.
+                </p>
+                <a href="#contato" class="service-link" data-service="Interfonia e Videoporteiro">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card S6 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Cerca Elétrica</h3>
+                <p class="service-card-text">
+                  Proteção perimetral eficiente com hastes reforçadas, central de choque homologada e integração opcional com sistema de alarme e aplicativo.
+                </p>
+                <a href="#contato" class="service-link" data-service="Cerca Elétrica">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <!-- BLOCO 2: INFORMÁTICA -->
+          <div class="service-pillar" id="panel-informatica" data-category="informatica">
+            <div class="pillar-header reveal">
+              <div class="pillar-title-group">
+                <span class="pillar-badge">Pilar 02</span>
+                <h3 class="pillar-title">Informática &amp; Infraestrutura</h3>
+              </div>
+              <p class="pillar-desc">Desempenho, estabilidade e continuidade para seus computadores e redes corporativas.</p>
+            </div>
+
+            <div class="services-grid" data-stagger="80">
+              <!-- Card I1 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Manutenção de Desktops e Notebooks</h3>
+                <p class="service-card-text">
+                  Assistência técnica especializada para aparelhos de todas as marcas e modelos. Diagnóstico preciso, limpeza interna preventiva, troca de pasta térmica, formatação com backup e reparo de componentes.
+                </p>
+                <a href="#contato" class="service-link" data-service="Manutenção de Desktops e Notebooks">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card I2 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="16" height="16" x="4" y="4" rx="2"/>
+                    <rect width="6" height="6" x="9" y="9" rx="1"/>
+                    <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Upgrades (SSD &amp; Memória RAM)</h3>
+                <p class="service-card-text">
+                  Deixe seu equipamento até 10x mais rápido. Instalação de SSDs NVMe/SATA, expansão de memória RAM e migração completa do sistema sem perder dados.
+                </p>
+                <a href="#contato" class="service-link" data-service="Upgrades (SSD e RAM)">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card I3 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="3" rx="2"/>
+                    <line x1="8" x2="16" y1="21" y2="21"/>
+                    <line x1="12" x2="12" y1="17" y2="21"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Montagem de Computadores Sob Medida</h3>
+                <p class="service-card-text">
+                  Consultoria e montagem profissional de estações de trabalho corporativas, máquinas para arquitetura/edição e setups gamers com cable management impecável.
+                </p>
+                <a href="#contato" class="service-link" data-service="Montagem de Computadores Sob Medida">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card I4 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20h.01"/>
+                    <path d="M2 8.82a15 15 0 0 1 20 0"/>
+                    <path d="M5 12.859a10 10 0 0 1 14 0"/>
+                    <path d="M8.5 16.429a5 5 0 0 1 7 0"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Redes Cabeadas e Wi-Fi Corporativo</h3>
+                <p class="service-card-text">
+                  Cabeamento estruturado, organização de racks, switches gerenciáveis e redes Wi-Fi Mesh de alta cobertura para eliminar quedas e lentidão.
+                </p>
+                <a href="#contato" class="service-link" data-service="Redes e Wi-Fi Corporativo">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+
+              <!-- Card I5 -->
+              <article class="service-card reveal">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>
+                  </svg>
+                </div>
+                <h3 class="service-card-title">Suporte Técnico Especializado</h3>
+                <p class="service-card-text">
+                  Atendimento presencial e remoto ágil para empresas e usuários exigentes, com planos preventivos que mantêm sua operação sempre produtiva.
+                </p>
+                <a href="#contato" class="service-link" data-service="Suporte Técnico Especializado">
+                  Solicitar orçamento
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. DIFERENCIAIS ("POR QUE ESCOLHER A WR SOLUÇÕES EM TECNOLOGIA?")
+         ========================================================================= -->
+    <section class="section section-dark" id="diferenciais">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow">Excelência Técnica</span>
+          <h2 class="section-title">Por que escolher a WR Soluções em Tecnologia?</h2>
+          <p class="section-subtitle">
+            Cuidamos de cada detalhe — do planejamento inicial ao acabamento final — para entregar segurança real e tecnologia que funciona sem dor de cabeça.
+          </p>
+        </div>
+
+        <div class="features-grid" data-stagger="95">
+          <!-- Diferencial 1 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Instalação Limpa e Organizada</h3>
+            <p class="feature-text">
+              Respeitamos o seu ambiente. Trabalhamos com cabeamento discreto e acabamento limpo, sem fios aparentes.
+            </p>
+          </article>
+
+          <!-- Diferencial 2 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="5"/>
+                <path d="M20 21a8 8 0 0 0-16 0"/>
+                <path d="m16 11 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Técnicos Especializados</h3>
+            <p class="feature-text">
+              Profissionais experientes e constantemente atualizados nas melhores práticas de TI, redes e segurança eletrônica para diagnósticos rápidos e assertivos.
+            </p>
+          </article>
+
+          <!-- Diferencial 3 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Marcas Líderes de Mercado</h3>
+            <p class="feature-text">
+              Trabalhamos exclusivamente com equipamentos originais, homologados e de fabricantes reconhecidos, garantindo longa vida útil e alta confiabilidade.
+            </p>
+          </article>
+
+          <!-- Diferencial 4 -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Suporte Pós-Venda Real</h3>
+            <p class="feature-text">
+              Nosso compromisso continua após a entrega. Oferecemos orientação completa de uso, garantia transparente e atendimento próximo sempre que você precisar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. SOBRE A WR TECNOLOGIA + NÚMEROS ANIMADOS
+         ========================================================================= -->
+    <section class="section section-white" id="sobre">
+      <div class="container about-grid">
+        <!-- Texto Institucional -->
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Sobre a WR Soluções em Tecnologia da Informação e Segurança Eletrônica</span>
+          <h2 class="section-title">Compromisso técnico que gera tranquilidade todos os dias</h2>
+          <p class="about-text">
+            A <strong>WR Soluções em Tecnologia da Informação e Segurança Eletrônica</strong> atua em <strong>Belo Horizonte</strong> como fornecedora de sistemas de segurança eletrônica e referência em assistência e infraestrutura de informática, unindo conhecimento técnico rigoroso, transparência no orçamento e execução impecável.
+          </p>
+          <p class="about-text">
+            Atendemos residências, condomínios, comércios e empresas com soluções sob medida — desde monitoramento inteligente e controle de acesso até assistência especializada para aparelhos de todas as marcas e modelos.
+          </p>
+
+          <ul class="about-checklist">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Avaliação técnica personalizada antes de cada projeto</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Orçamento claro, justo e sem surpresas na entrega</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Garantia documentada em peças e mão de obra especializada</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Grid de Contadores Animados (Atualizados automaticamente semana a semana) -->
+        <div class="stats-grid" data-stagger="90" aria-label="Números da WR Soluções em Tecnologia da Informação e Segurança Eletrônica">
+          <div class="stat-card reveal">
+            <span class="stat-number" data-stat="clientes" data-target="1150" data-prefix="+" data-suffix="">+0</span>
+            <span class="stat-label">Clientes Atendidos</span>
+            <span class="stat-detail">Residências e empresas satisfeitas</span>
+          </div>
+
+          <div class="stat-card stat-card-accent reveal">
+            <span class="stat-number" data-stat="projetos" data-target="1400" data-prefix="+" data-suffix="">+0</span>
+            <span class="stat-label">Projetos Entregues</span>
+            <span class="stat-detail">CFTV, redes, alarmes e upgrades</span>
+          </div>
+
+          <div class="stat-card reveal">
+            <span class="stat-number" data-stat="experiencia" data-target="10" data-prefix="+" data-suffix=" anos">+0</span>
+            <span class="stat-label">De Experiência</span>
+            <span class="stat-detail">Atuação sólida no setor técnico</span>
+          </div>
+
+          <div class="stat-card reveal">
+            <span class="stat-number" data-stat="aprovacao" data-target="99" data-prefix="" data-suffix="%" data-decimals="1">0%</span>
+            <span class="stat-label">Índice de Aprovação</span>
+            <span class="stat-detail">Recomendação ativa de clientes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. PROVA SOCIAL (DEPOIMENTOS)
+         ========================================================================= -->
+    <section class="section section-light" id="depoimentos">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-eyebrow">Prova Social</span>
+          <h2 class="section-title">Quem contrata a WR Soluções recomenda</h2>
+          <p class="section-subtitle">
+            A confiança dos nossos clientes é o nosso maior indicador de qualidade. Confira alguns relatos reais de atendimentos concluídos.
+          </p>
+        </div>
+
+        <div class="testimonials-grid" data-stagger="110">
+          <!-- Depoimento 1 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Instalaram todo o sistema de câmeras IP e alarme na minha empresa. O capricho no cabeamento e na configuração do aplicativo no celular superou todas as expectativas. Trabalho impecável!”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RM</div>
+              <div>
+                <strong class="author-name">Ricardo Mendes</strong>
+                <span class="author-role">CFTV IP &amp; Alarme Comercial</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Depoimento 2 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Nosso escritório sofria com quedas constantes de internet e computadores lentos. A equipe reestruturou a rede Wi-Fi e fez upgrade de SSD nas máquinas. Pareceu outro ambiente de trabalho!”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CA</div>
+              <div>
+                <strong class="author-name">Camila Almeida</strong>
+                <span class="author-role">Rede Corporativa &amp; Upgrades SSD</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Depoimento 3 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Atendimento pontual, educado e muito transparente. Colocaram fechadura digital na porta principal e videoporteiro aqui em casa. Explicaram tudo com paciência e deram total suporte.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">FS</div>
+              <div>
+                <strong class="author-name">Fernando Silva</strong>
+                <span class="author-role">Fechadura Digital &amp; Videoporteiro</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Depoimentos enviados pelo usuário -->
+          <article class="testimonial-card reveal">
+            <span class="testimonial-label">Depoimento de cliente</span>
+            <blockquote class="testimonial-quote">
+              “Nossas máquinas estavam travando muito e atrasando a rotina da clínica. A equipe fez a limpeza completa, otimização e backup de todos os arquivos sem perder nada. Serviço rápido e de extrema confiança!”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">PN</div>
+              <div>
+                <strong class="author-name">Patrícia Nogueira</strong>
+                <span class="author-role">Belo Horizonte - MG · Manutenção de Computadores &amp; Suporte Técnico</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="testimonial-label">Depoimento de cliente</span>
+            <blockquote class="testimonial-quote">
+              “Organizaram toda a bagunça de cabos da empresa e montaram o rack do zero. Além de ficar visualmente impecável, a velocidade e a estabilidade da nossa rede mudaram da água para o vinho.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">MA</div>
+              <div>
+                <strong class="author-name">Marcelo Andrade</strong>
+                <span class="author-role">Belo Horizonte - MG · Cabeamento Estruturado &amp; Rack de Rede</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="testimonial-label">Depoimento de cliente</span>
+            <blockquote class="testimonial-quote">
+              “Contratamos a WR Soluções para modernizar o controle de acesso e o interfone do prédio. Cumpriram o prazo à risca, entregaram tudo funcionando perfeitamente e deram total suporte para a portaria.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">JC</div>
+              <div>
+                <strong class="author-name">Juliana Costa</strong>
+                <span class="author-role">Belo Horizonte - MG · Controle de Acesso &amp; Interfonia Condominial</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="testimonial-label">Depoimento de cliente</span>
+            <blockquote class="testimonial-quote">
+              “Tive um problema urgente no servidor do escritório e fui atendido no mesmo dia. Resolveram o defeito, configuraram o backup automático e o sinal do Wi-Fi agora pega no andar inteiro sem cair.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CE</div>
+              <div>
+                <strong class="author-name">Carlos Eduardo</strong>
+                <span class="author-role">Belo Horizonte - MG · Rede Wi-Fi &amp; Backup Corporativo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <span class="testimonial-label">Depoimento de cliente</span>
+            <blockquote class="testimonial-quote">
+              “Instalaram o sistema de monitoramento na minha loja com excelente acabamento, sem fios aparentes. Consigo acompanhar tudo pelo celular em alta definição e com total tranquilidade.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RV</div>
+              <div>
+                <strong class="author-name">Renata Vasconcelos</strong>
+                <span class="author-role">Belo Horizonte - MG · Câmeras CFTV &amp; Monitoramento Remoto</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+
+        <div class="section-header section-header-center recommendations-header reveal">
+          <h3 class="section-title">Recomendações da equipe WR</h3>
+          <p class="section-subtitle">
+            Dicas técnicas para melhorar a segurança e a infraestrutura da sua empresa ou residência.
+          </p>
+        </div>
+
+        <div class="testimonials-grid recommendations-grid" data-stagger="110">
+          <article class="testimonial-card recommendation-card reveal">
+            <span class="recommendation-label">Recomendação técnica</span>
+            <h4 class="recommendation-title">Planeje a cobertura das câmeras</h4>
+            <p class="testimonial-quote">
+              Mapeie entradas, áreas de circulação e pontos vulneráveis antes da instalação. O posicionamento adequado ajuda a reduzir pontos cegos e facilita a identificação de eventos.
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">WR</div>
+              <div>
+                <strong class="author-name">Equipe WR</strong>
+                <span class="author-role">CFTV e monitoramento</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card recommendation-card reveal">
+            <span class="recommendation-label">Recomendação técnica</span>
+            <h4 class="recommendation-title">Dimensione bem sua rede Wi-Fi</h4>
+            <p class="testimonial-quote">
+              Considere o tamanho do ambiente, a quantidade de dispositivos e os locais de uso. Um bom posicionamento dos equipamentos e uma rede protegida ajudam a manter a conexão estável.
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">WR</div>
+              <div>
+                <strong class="author-name">Equipe WR</strong>
+                <span class="author-role">Redes e infraestrutura</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card recommendation-card reveal">
+            <span class="recommendation-label">Recomendação técnica</span>
+            <h4 class="recommendation-title">Revise os acessos periodicamente</h4>
+            <p class="testimonial-quote">
+              Mantenha atualizada a lista de pessoas autorizadas em fechaduras e sistemas de controle de acesso. Remova permissões que não são mais necessárias e confira o funcionamento dos equipamentos.
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">WR</div>
+              <div>
+                <strong class="author-name">Equipe WR</strong>
+                <span class="author-role">Controle de acesso</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. CHAMADA FINAL (CTA) E CONTATO
+         ========================================================================= -->
+    <section class="section section-dark section-contact" id="contato">
+      <div class="container">
+        <!-- Banner CTA de Destaque -->
+        <div class="cta-banner reveal">
+          <div class="cta-banner-content">
+            <span class="section-eyebrow">Orçamento Sem Compromisso</span>
+            <h2 class="cta-banner-title">Pronto para modernizar sua empresa e residência e proteger o que importa?</h2>
+            <p class="cta-banner-text">
+              Fale diretamente com nosso especialista e receba uma recomendação técnica personalizada para a sua necessidade.
+            </p>
+          </div>
+        </div>
+
+        <!-- Grid de Informações de Contato + Formulário -->
+        <div class="contact-grid">
+          <!-- Coluna Esquerda: Informações -->
+          <div class="contact-info reveal">
+            <h3 class="contact-heading">Canais de Atendimento</h3>
+            <p class="contact-lead">
+              Prefere enviar os detalhes do seu projeto? Preencha o formulário ao lado ou entre em contato diretamente pelos canais abaixo.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Contato Direto</span>
+                  <a href="tel:+5531985114250" class="contact-value">(31) 98511-4250</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Área de Atendimento</span>
+                  <span class="contact-value">Atendimento em Minas Gerais</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Horário de Atendimento</span>
+                  <span class="contact-value">
+                    Segunda a sexta-feira, das 08:00h às 12:00h e das 13h30 às 18:00h.
+                    <small class="contact-hours-note">Fechado para almoço entre 12:00h e 13h30. Finais de semana e feriados: fechado.</small>
+                  </span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Especialidades</span>
+                  <span class="contact-value">Sistemas de Segurança e Assistência em Todas as Marcas e Modelos</span>
+                </div>
+              </li>
+            </ul>
+
+            <!-- Redes Sociais -->
+          </div>
+
+          <!-- Coluna Direita: Formulário de Orçamento -->
+          <div class="contact-form-card reveal" data-delay="100">
+            <h3 class="form-title">Solicite seu Orçamento</h3>
+            <p class="form-subtitle">Preencha os campos abaixo para iniciar seu atendimento rapidamente.</p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="nome" class="form-label">Nome completo <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  class="form-input"
+                  placeholder="Ex.: João Pereira"
+                  autocomplete="name"
+                  required
+                >
+                <span class="error-message" id="erro-nome" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefone" class="form-label">WhatsApp / Telefone <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    class="form-input"
+                    placeholder="(31) 90000-0000"
+                    autocomplete="tel"
+                    required
+                  >
+                  <span class="error-message" id="erro-telefone" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="servico" class="form-label">Serviço desejado <span class="required" aria-hidden="true">*</span></label>
+                  <select id="servico" name="servico" class="form-input form-select" required>
+                    <option value="">Selecione uma opção</option>
+                    <optgroup label="Segurança Eletrônica">
+                      <option value="Câmeras CFTV (HD e IP)">Câmeras CFTV (HD e IP)</option>
+                      <option value="Centrais de Alarme">Centrais de Alarme</option>
+                      <option value="Controle de Acesso">Controle de Acesso</option>
+                      <option value="Fechaduras Digitais">Fechaduras Digitais</option>
+                      <option value="Interfonia e Videoporteiro">Interfonia e Videoporteiro</option>
+                      <option value="Cerca Elétrica">Cerca Elétrica</option>
+                    </optgroup>
+                    <optgroup label="Informática">
+                      <option value="Manutenção de Desktops e Notebooks">Manutenção de Desktops e Notebooks</option>
+                      <option value="Upgrades (SSD e RAM)">Upgrades (SSD e RAM)</option>
+                      <option value="Montagem de Computadores Sob Medida">Montagem de Computadores Sob Medida</option>
+                      <option value="Redes e Wi-Fi Corporativo">Redes e Wi-Fi Corporativo</option>
+                      <option value="Suporte Técnico Especializado">Suporte Técnico Especializado</option>
+                    </optgroup>
+                    <option value="Outro Projeto / Consultoria">Outro Projeto / Consultoria</option>
+                  </select>
+                  <span class="error-message" id="erro-servico" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem" class="form-label">Detalhes da sua necessidade <span class="required" aria-hidden="true">*</span></label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="3"
+                  class="form-input form-textarea"
+                  placeholder="Conte brevemente se é para residência ou empresa, quantidade de câmeras/computadores ou o problema que precisa resolver..."
+                  required
+                ></textarea>
+                <span class="error-message" id="erro-mensagem" role="alert"></span>
+              </div>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="enviar-whatsapp" name="enviar_whatsapp" checked>
+                <span>Abrir conversa no WhatsApp com minha mensagem já preenchida</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Enviar Solicitação por WhatsApp
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" x2="11" y1="2" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+
+              <!-- Feedback de Sucesso -->
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       8. RODAPÉ (FOOTER)
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Marca e Descrição -->
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="logo.jpg" alt="" width="1100" height="733">
+            </span>
+          </a>
+          <p class="footer-desc">
+            <strong>WR Soluções em Tecnologia da Informação e Segurança Eletrônica</strong> — Fornecedor de sistemas de segurança eletrônica, assistência em todas as marcas e modelos e soluções profissionais em informática em Belo Horizonte.
+          </p>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div class="footer-col">
+          <h3 class="footer-title">Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#sobre">Sobre a WR</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Serviços Principais -->
+        <div class="footer-col">
+          <h3 class="footer-title">Especialidades</h3>
+          <ul class="footer-links">
+            <li><a href="#servicos" data-quick-filter="seguranca">Câmeras CFTV e Alarmes</a></li>
+            <li><a href="#servicos" data-quick-filter="seguranca">Mecânicas e Eletroímã</a></li>
+            <li><a href="#servicos" data-quick-filter="informatica">Manutenção e Upgrades SSD/RAM</a></li>
+            <li><a href="#servicos" data-quick-filter="informatica">Redes e Wi-Fi Corporativo</a></li>
+          </ul>
+        </div>
+
+        <!-- Contato Resumido -->
+        <div class="footer-col">
+          <h3 class="footer-title">Atendimento</h3>
+          <ul class="footer-meta">
+            <li><a href="tel:+5531985114250">(31) 98511-4250</a></li>
+            <li>Atendimento em Minas Gerais</li>
+            <li>
+              Segunda a sexta-feira, das 08:00h às 12:00h e das 13h30 às 18:00h.<br>
+              Fechado para almoço entre 12:00h e 13h30. Finais de semana e feriados: fechado.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> <strong>WR Soluções em Tecnologia da Informação e Segurança Eletrônica</strong>. Todos os direitos reservados.</p>
+        <a href="#inicio" class="back-to-top" aria-label="Voltar ao topo da página">
+          Voltar ao topo
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ========================================================================= -->
+  <a
+    href="https://wa.me/5531985114250?text=Em%20que%20posso%20ajudar"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsapp-float"
+    aria-label="Conversar com a WR Soluções em Tecnologia da Informação e Segurança Eletrônica pelo WhatsApp"
+  >
+    <span class="whatsapp-tooltip" aria-hidden="true">
+      <span class="whatsapp-status-dot"></span>
+      <span class="whatsapp-copy">
+        <strong>Precisa de ajuda?</strong>
+        <span>Fale com a WR pelo WhatsApp</span>
+      </span>
+    </span>
+    <span class="whatsapp-icon" aria-hidden="true">
+      <span class="whatsapp-sheen"></span>
+      <svg class="whatsapp-svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.95L0 24l6.31-1.65a11.87 11.87 0 0 0 5.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91a11.84 11.84 0 0 0-3.47-8.43ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.75.98 1-3.65-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.88-9.92 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+      </svg>
+    </span>
+  </a>
+
+  <!-- Script Principal (ES6+) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
