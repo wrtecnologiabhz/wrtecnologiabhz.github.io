@@ -103,7 +103,7 @@ document.getElementById('leadForm').addEventListener('submit', function (e) {
     `*Detalhes:* ${detalhes}`;
 
   if (e.submitter && e.submitter.value === 'email') {
-    const seuEmail = "webert@wrtecnologiabhz.com.br";
+    const seuEmail = "comercial@wrtecnologiabhz.com.br";
     const assunto = encodeURIComponent(`Proposta: ${sistema} - ${empresa}`);
     const corpo = encodeURIComponent(textoMensagem.replace(/\*/g, ''));
     window.location.href = `mailto:${seuEmail}?subject=${assunto}&body=${corpo}`;
