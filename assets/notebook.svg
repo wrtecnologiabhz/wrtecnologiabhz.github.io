@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="450" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122B49"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="124" y1="57" x2="355" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173E64"/>
+      <stop offset="1" stop-color="#0B1729"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="92" y1="215" x2="390" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" rx="20" fill="url(#bg)"/>
+  <circle cx="376" cy="72" r="72" fill="#0EA5E9" fill-opacity=".08"/>
+  <circle cx="96" cy="218" r="62" fill="#38BDF8" fill-opacity=".06"/>
+  <rect x="127" y="48" width="226" height="158" rx="13" fill="#091321" stroke="#47769B" stroke-width="3"/>
+  <rect x="138" y="59" width="204" height="136" rx="7" fill="url(#screen)"/>
+  <path d="M163 164 203 122l24 22 42-49 48 69H163Z" fill="#0EA5E9" fill-opacity=".3"/>
+  <path d="m194 160 31-31 16 15 27-32 31 48h-105Z" fill="#7DD3FC" fill-opacity=".5"/>
+  <circle cx="240" cy="53" r="2" fill="#7DD3FC"/>
+  <path d="M103 211h274l25 29c3 4 0 10-5 10H83c-5 0-8-6-5-10l25-29Z" fill="#22364D" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M202 218h76l-7 9h-62l-7-9Z" fill="#0B1729" stroke="#4B6D8B" stroke-width="1.5"/>
+  <path d="M135 231h38m-27 8h45m72-8h57" stroke="#7894AE" stroke-opacity=".42" stroke-width="2" stroke-linecap="round"/>
+</svg>
